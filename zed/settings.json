@@ -9,6 +9,9 @@
   "auto_indent": "syntax_aware",
   "cli_default_open_behavior": "new_window",
   "agent_servers": {
+    "antigravity-acp": {
+      "type": "registry"
+    },
     "pi-acp": {
       "default_config_options": {
         "model": "openai-codex/gpt-6-astra"
@@ -153,20 +156,20 @@
   "languages": {
     "Go": {
       "tab_size": 4,
-      "auto_indent": "syntax_aware",
+      "auto_indent": "preserve_indent",
       "format_on_save": "on",
       "formatter": "language_server",
       "language_servers": [
         "gopls",
         "golangci-lint"
       ],
-      "hard_tabs": false,
+      "hard_tabs": true,
       "code_actions_on_format": {
-        "source.organizeImports": true,
+        "source.organizeImports": true
       },
       "debuggers": [
         "Delve"
-      ],
+      ]
     },
     "JSON": {
       "prettier": {
